@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 构建产物
+build/
+dist/
+dist_new/
+*.exe
+
+# 日志
+*.log
+
+# 用户本地数据（账号、配置、游戏路径等）
+data/*
+存档报告.html
+
+# 测试截图与临时产物
+smoke/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 环境变量与密钥
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
